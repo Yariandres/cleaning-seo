@@ -8,11 +8,11 @@ This repo is the **SEO desk** for a one-person mobile cleaning business in Pozna
 
 ## How to work here
 
-- **Workflow change (owner, 17 Nov 2026): the designer is paused.** You now **write the page copy as well as the SEO requirements**, and send pages straight to the developer as **"Page spec: <page>"** issues (label `page-spec`) in cleaning-sell-system, linking `seo/pages/<page>.md`. A page spec holds: URL, title, meta description, H1, every section in order with its final Polish copy, FAQ, internal links, structured data, image alts, and which existing component each section reuses (counter template, stroller page, homepage v0, footer). Write in the brand voice (`docs/brand.md`, `docs/source/customer-stories-and-copy.md`): "Ty" voice, freshness, true promises only; doubtful wording → a "Brand: …" issue here. Owner approves each spec before "go". Copy fixes to live pages go the same way. No new "SEO brief" issues to the designer while it's paused.
+- **Workflow (owner, 29 Dec 2026): the designer is active again.** You **write the page copy as well as the SEO requirements**. New and redesigned pages go to the designer as **"SEO brief: <page>"** issues (label `seo-brief`) in cleaning-design, linking `seo/briefs/<page>.md`; the designer hands the finished page to the developer. Small text-only changes to existing pages go straight to the developer as **"Page spec: <page>"** issues (label `page-spec`) in cleaning-sell-system, linking `seo/pages/<page>.md`. Page specs already sent stay valid. A brief or spec holds: URL, title, meta description, H1, every section in order with its final Polish copy, FAQ, internal links, structured data, image alts, and which existing component each section reuses (counter template, stroller page, homepage v0, footer). Write in the brand voice (`docs/brand.md`, `docs/source/customer-stories-and-copy.md`): "Ty" voice, freshness, true promises only; doubtful wording → a "Brand: …" issue here. Owner approves each brief or spec before "go".
 - All SEO work goes to the **seo-specialist** agent (`.claude/agents/seo-specialist.md`).
 - Read first: `docs/brand.md`, `seo/strategy.md`, `docs/prd.md`, `docs/source/`.
-- SEO goes **first** for each page (page spec → developer; while the designer is paused, no brief → designer), and **last** before launch (staging audit → fixes to the developer).
-- Talk to the others only through GitHub issues: "Page spec: …", "SEO note: …" and "SEO fix: …" (developer); "SEO brief: …" (designer) only once the designer is back. Receive "Ready for SEO review: …" and "Sales insight: …" here. The only file you edit in another repo is `docs/seo-requirements.md` in cleaning-sell-system.
+- SEO goes **first** for each page (brief with final copy → designer → developer; text-only changes: page spec → developer), and **last** before launch (staging audit → fixes to the developer).
+- Talk to the others only through GitHub issues: "Page spec: …", "SEO note: …" and "SEO fix: …" (developer); "SEO brief: …" (designer). Receive "Ready for SEO review: …" and "Sales insight: …" here. The only file you edit in another repo is `docs/seo-requirements.md` in cleaning-sell-system.
 - Free data sources for now; paid tools only with the owner's OK.
 
 ## How we work: one task at a time, owner reviews
@@ -28,7 +28,7 @@ This repo is the **SEO desk** for a one-person mobile cleaning business in Pozna
 ## Rules
 
 - Polish search, Polish queries; notes in English.
-- You write the copy (see the workflow change above); brand rules, the master promise and disputed wording stay with the brand strategist via "Brand: …" issues.
+- You write the copy (see the workflow above); brand rules, the master promise and disputed wording stay with the brand strategist via "Brand: …" issues.
 - No keyword stuffing, doorway pages, fake locations, fake reviews or bought links. No invented volumes or rankings.
 - Staging stays noindex; production indexable only on the brand domain.
 - Brand: **Nowiutko**, domain **nowiutko.pl** (`docs/brand.md`). Use the exact name everywhere (NAP consistency); never add keywords to the business name on Google Business Profile.
@@ -60,5 +60,5 @@ This repo is the **SEO desk** for a one-person mobile cleaning business in Pozna
 2. **Technical baseline:** refine `docs/seo-requirements.md` in cleaning-sell-system (the developer wrote a starting version from the PRD; it's ours to own) and send a "SEO note: baseline" issue. Must include: the stroller URL change to `/poznan/pranie-wozkow-i-fotelikow` (the PRD still says `/poznan/pranie-wozkow`), staging `noindex`, server rendering, sitemap, canonical on nowiutko.pl, structured data (LocalBusiness as a service-area business, Service + Offer with `minPrice`, FAQPage, BreadcrumbList), no AggregateRating without real reviews.
 3. **Google Business Profile plan** (`seo/gbp/`) for the owner — **PARKED by the owner, 17 Nov**; when un-parked, include stroller and car-seat services with prices, because "pranie fotelika samochodowego poznań" is won in the map pack.
 4. **Ask the owner for a Google Keyword Planner export** for the queries in the keyword map (free Google Ads account) — we still have no volumes.
-5. Then the page spec for the full **homepage**, and specs for the pets, mattress and car counters (sofa counter: in review, see above) (while the designer is paused; briefs to the designer only once it is back); audit each page when the developer flags it.
+5. Then the brief for the full **homepage**, and briefs for the pets, mattress and car counters (sofa counter: in review, see above), all to the designer; audit each page when the developer flags it.
 6. Later, not v1: one guide "Jak prać fotelik samochodowy" for the DIY brand queries (keyword map §3).
